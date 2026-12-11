@@ -22,4 +22,4 @@ Advancing trustworthy and efficient intelligence across data, models, and reason
 
 ## Team Members
 
-![Research Framework](images/Research Framework.svg)
+![Research Framework](Research Framework.svg)
