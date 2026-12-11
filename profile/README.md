@@ -22,4 +22,4 @@ Advancing trustworthy and efficient intelligence across data, models, and reason
 
 ## Team Members
 
-![Research Framework]([Research Framework.svg](https://github.com/TEI-Research/.github/blob/main/profile/Research%20Framework.svg))
+![image](https://github.com/TEI-Research/.github/blob/main/profile/Research%20Framework.svg)
